@@ -1,3 +1,6 @@
+# REVIEWERS
+This projects BOM does not contain all pieces listed in the repo - I will cover the cost of these pieces myself.
+
 # Music Player
 |<img width="1724" height="930" alt="image" src="https://github.com/user-attachments/assets/52996239-98eb-4d28-8e13-63ebaf2dfe8f" />|<img width="1724" height="930" alt="image" src="https://github.com/user-attachments/assets/66ebaf65-c032-4b3e-949f-9da60a13e8d1" />|
 |---|---|
